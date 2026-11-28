@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#172b3a">
+<title>Godwin Ushie Ushie | Professional Portfolio</title>
+<meta name="description" content="Professional portfolio of Godwin Ushie Ushie, an administration and operations professional based in Nigeria.">
+<link rel="canonical" href="https://godwin-ushie-ushie.netlify.app/">
+
+<!-- Social media link previews (WhatsApp, Facebook, LinkedIn, X, Telegram) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Godwin Ushie Ushie">
+<meta property="og:url" content="https://godwin-ushie-ushie.netlify.app/">
+<meta property="og:title" content="Godwin Ushie Ushie | Professional Portfolio">
+<meta property="og:description" content="Administration and operations professional based in Calabar, Nigeria. Office coordination, records, contracts, logistics and HR support.">
+<meta property="og:image" content="https://godwin-ushie-ushie.netlify.app/godwin.jpg">
+<meta property="og:image:alt" content="Godwin Ushie Ushie">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Godwin Ushie Ushie | Professional Portfolio">
+<meta name="twitter:description" content="Administration and operations professional based in Calabar, Nigeria.">
+<meta name="twitter:image" content="https://godwin-ushie-ushie.netlify.app/godwin.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{--navy:#172b3a;--navy-light:#304554;--cream:#f7f5f0;--muted:#71808a;--accent:#b86f4d;--line:#deded8;--peach:#d49a7b;--serif:Georgia,serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{background:var(--cream);color:var(--navy);font-family:"DM Sans",sans-serif;line-height:1.7}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.container{width:min(1160px,90%);margin:auto}
+h1,h2,h3{font-family:"Manrope",sans-serif;line-height:1.15}
+h2{font-size:clamp(35px,4vw,55px);font-weight:600;letter-spacing:-2px}
+em{font-family:var(--serif);font-weight:400;color:var(--accent)}
+.eyebrow{font-size:10px;letter-spacing:3px;font-weight:700;color:var(--accent);margin-bottom:20px}
+.light{color:var(--peach)}
+.muted,.hero-description,.profile-description{color:var(--muted)}
+section{padding:110px 0}
+
+/* Nav */
+header{height:80px;position:sticky;top:0;z-index:1000;background:rgba(247,245,240,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.navbar{height:100%;display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:"Manrope",sans-serif;font-size:27px;font-weight:800;letter-spacing:-2px}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;align-items:center;gap:32px}
+.nav-links a{font-size:12px;font-weight:600;transition:.3s}
+.nav-links a:hover,.nav-links a.active{color:var(--accent)}
+.nav-links .nav-cta{border-bottom:1px solid var(--accent);padding:8px 0}
+.menu-btn{display:none;background:none;border:none;font-size:27px;cursor:pointer;color:var(--navy)}
+
+/* Hero */
+.hero{min-height:650px;padding:90px 0;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:70px}
+.hero h1{font-size:clamp(55px,7vw,90px);letter-spacing:-5px;margin-bottom:20px}
+.hero-role{font-size:17px;font-weight:700;margin-bottom:15px}
+.hero-description{max-width:510px;font-size:14px;line-height:2}
+.hero-buttons{display:flex;align-items:center;gap:25px;margin-top:30px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:20px;padding:15px 22px;font-size:11px;font-weight:700;transition:.3s;cursor:pointer}
+.btn-dark{background:var(--navy);color:#fff}
+.btn-dark:hover{background:var(--accent);transform:translateY(-3px)}
+.btn-outline{border:1px solid var(--navy)}
+.btn-outline:hover{background:var(--navy);color:#fff}
+.hero-location{margin-top:45px;color:var(--muted);font-size:11px}
+.hero-location span{color:var(--accent);margin-right:8px}
+.photo-area{position:relative;max-width:420px;width:100%;justify-self:end}
+.photo-frame{height:470px;padding:13px;background:#e5e1d8;position:relative}
+.photo-frame::after{content:"";position:absolute;border:1px solid #c6b5a6;inset:25px -17px -17px 25px}
+.photo-frame img{width:100%;height:100%;object-fit:cover;position:relative;z-index:1}
+.photo-caption{position:relative;z-index:2;display:flex;justify-content:space-between;padding-top:25px;font-size:9px;color:var(--muted)}
+
+/* Intro */
+.intro{background:var(--navy);color:#fff;padding:75px 0}
+.intro-grid{display:grid;grid-template-columns:.5fr 1.5fr;gap:60px}
+.intro-text{font-family:var(--serif);font-size:clamp(23px,3vw,34px);line-height:1.5}
+
+/* Two-column layouts */
+.two-column,.community-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:90px}
+.community-grid{grid-template-columns:.85fr 1.15fr}
+.profile,.education{padding:120px 0}
+.profile-lead{font-size:19px;color:var(--navy-light);margin-bottom:20px}
+.profile-description{font-size:14px;line-height:2;margin-top:20px}
+.competencies{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:50px}
+.competency{border-top:1px solid var(--line);padding-top:18px}
+.competency .number{font-size:10px;color:var(--accent)}
+.competency h3{font-size:15px;margin:12px 0}
+.competency p{font-size:12px;color:var(--muted)}
+
+/* Experience */
+.experience{background:#eeece5}
+.experience-heading{margin-bottom:60px}
+.experience-heading h2{margin-bottom:15px}
+.experience-heading p:last-child{color:var(--muted);font-size:13px}
+.timeline{border-top:1px solid #d5d5cd}
+.timeline-item{display:grid;grid-template-columns:220px 1fr;gap:40px;padding:35px 0;border-bottom:1px solid #d5d5cd}
+.timeline-date{font-size:10px;color:var(--accent);font-weight:700;letter-spacing:1px}
+.type{font-size:9px;color:var(--accent);letter-spacing:2px;font-weight:700}
+.timeline-content h3{font-size:21px;margin:8px 0 3px}
+.company{color:var(--muted);font-size:12px;margin-bottom:15px}
+.timeline-content ul{padding-left:18px;color:#61717a;font-size:12px}
+.timeline-content li{margin-bottom:7px}
+
+/* Education */
+.education-card{padding:30px;background:#eae6dd;border-left:3px solid var(--accent);margin-bottom:45px}
+.education-card h3{font-size:21px;margin:12px 0 8px}
+.education-card p{color:var(--muted);font-size:13px}
+.cert-title{font-size:17px;margin-bottom:20px}
+.cert-item{display:grid;grid-template-columns:65px 1fr;gap:20px;border-top:1px solid var(--line);padding:15px 0}
+.cert-year{font-size:11px;color:var(--accent);font-weight:700}
+.cert-item p{font-size:12px;color:var(--muted)}
+.cert-item strong{color:var(--navy);font-size:13px}
+
+/* Community */
+.community,.contact{background:var(--navy);color:#fff}
+.community-item{border-bottom:1px solid rgba(255,255,255,.2);padding-bottom:25px;margin-bottom:25px}
+.community-item:last-child{border-bottom:none}
+.community-date{font-size:9px;letter-spacing:2px;color:var(--peach);margin-bottom:8px}
+.community-item h3{font-size:17px;margin-bottom:10px}
+.community-item p{font-size:12px;color:#b8c2c5}
+
+/* Skills & languages */
+.additional-grid{display:grid;grid-template-columns:1fr 1fr;gap:90px}
+.additional h3{font-size:24px;margin-bottom:25px}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skill{border:1px solid var(--line);padding:9px 13px;font-size:11px;color:var(--navy-light)}
+.language-item{display:flex;justify-content:space-between;gap:15px;border-top:1px solid var(--line);padding:13px 0;font-size:12px}
+.language-item span{color:var(--muted);text-align:right}
+
+/* LinkedIn */
+.social{background:#eae7df;padding:100px 0}
+.social-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}
+.social-description{color:var(--muted);font-size:13px;margin:20px 0}
+.linkedin-card{background:#fff;border:1px solid #ddd;padding:20px;box-shadow:12px 14px 0 rgba(23,43,58,.06);transition:.3s}
+.linkedin-card:hover{transform:translateY(-5px)}
+.linkedin-top{display:flex;align-items:center;gap:10px;font-size:9px;letter-spacing:2px;color:var(--muted)}
+.linkedin-icon{background:#0a66c2;color:#fff;padding:2px 7px;font-weight:700;font-size:15px}
+.linkedin-banner{height:130px;background:#d8dcd8;display:grid;place-items:center;color:#69777a;font-size:9px;letter-spacing:2px;margin:20px 0;text-align:center}
+.linkedin-person{display:flex;align-items:center;gap:15px}
+.linkedin-avatar{width:50px;height:50px;border-radius:50%;background:#e7ddd2;color:var(--accent);display:grid;place-items:center;font-family:var(--serif);font-size:20px}
+.linkedin-person strong{display:block;font-size:13px}
+.linkedin-person span{display:block;font-size:10px;color:var(--muted)}
+.linkedin-note{font-size:9px;color:#899396;border-top:1px solid #eee;padding-top:12px;margin-top:15px}
+
+/* Contact */
+.contact h2{font-size:clamp(42px,5vw,65px)}
+.contact-description{color:#b8c2c5;font-size:13px;max-width:430px;margin-top:20px}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;margin-top:60px;border-top:1px solid rgba(255,255,255,.2);padding-top:25px}
+.contact-item small{display:block;color:var(--peach);font-size:9px;letter-spacing:2px;margin-bottom:8px}
+.contact-item a{font-size:12px;overflow-wrap:anywhere}
+.contact-item a:hover{color:var(--peach)}
+
+/* Footer */
+footer{background:#10212e;color:#9daeb4;padding:25px 0}
+.footer-content{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer p{font-size:10px}
+
+:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+
+@media(max-width:850px){
+.menu-btn{display:block}
+.nav-links{display:none;position:absolute;top:80px;left:0;width:100%;background:var(--cream);padding:25px 5%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}
+.nav-links.open{display:flex}
+.hero{grid-template-columns:1fr;gap:55px;padding:65px 0}
+.photo-area{justify-self:center;width:85%}
+.two-column,.community-grid{grid-template-columns:1fr;gap:40px}
+.intro-grid{grid-template-columns:1fr;gap:15px}
+.timeline-item{grid-template-columns:150px 1fr;gap:25px}
+.social-grid{grid-template-columns:1fr;gap:45px}
+.additional-grid{gap:45px}
+}
+@media(max-width:560px){
+.hero h1{font-size:58px}
+.photo-frame{height:370px}
+.competencies,.additional-grid,.contact-grid{grid-template-columns:1fr}
+.contact-grid{gap:25px}
+section{padding:75px 0}
+.profile,.education{padding:75px 0}
+.timeline-item{grid-template-columns:1fr;gap:12px}
+.hero-buttons{align-items:flex-start;flex-direction:column}
+.language-item{flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container navbar">
+<a href="#home" class="logo">GU<span>.</span></a>
+<button class="menu-btn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="nav-links" aria-label="Main navigation">
+<a href="#profile">Profile</a>
+<a href="#experience">Experience</a>
+<a href="#education">Education</a>
+<a href="#community">Community</a>
+<a href="#contact" class="nav-cta">Contact ↗</a>
+</nav>
+</div>
+</header>
+
+<main>
+
+<section class="hero container" id="home" style="padding:90px 0">
+<div>
+<p class="eyebrow">PROFESSIONAL PORTFOLIO</p>
+<h1>Godwin Ushie<br><em>Ushie.</em></h1>
+<p class="hero-role">Administration &amp; Operations Professional</p>
+<p class="hero-description">I bring structure to busy operations — coordinating people, resources, records and day-to-day administrative work with care, accountability and attention to detail.</p>
+<div class="hero-buttons">
+<a href="#experience" class="btn btn-dark">Explore my experience ↘</a>
+<a href="mailto:ushiegodwin20@gmail.com" class="btn btn-outline">Contact me ↗</a>
+</div>
+<p class="hero-location"><span>●</span> Calabar, Nigeria</p>
+</div>
+
+<div class="photo-area">
+<div class="photo-frame">
+<img src="godwin.jpg" alt="Godwin Ushie Ushie">
+</div>
+<div class="photo-caption">
+<span>01 / PROFILE</span>
+<span>Professional · Thoughtful · Dependable</span>
+</div>
+</div>
+</section>
+
+<section class="intro">
+<div class="container intro-grid">
+<p class="eyebrow light">A PRACTICAL APPROACH</p>
+<p class="intro-text">Good administration is more than keeping things organised. It is helping people do their best work, making information accessible and ensuring the details are handled properly.</p>
+</div>
+</section>
+
+<section class="profile container" id="profile">
+<div class="two-column">
+<div>
+<p class="eyebrow">01 — PROFESSIONAL PROFILE</p>
+<h2>Steady hands.<br><em>Clear processes.</em></h2>
+</div>
+<div>
+<p class="profile-lead">An administration and operations professional with practical experience across several organisational functions.</p>
+<p class="profile-description">
+Experienced in office coordination, contract and invoice administration, inventory and logistics management, travel coordination, records management and HR support.
+<br><br>
+Holds a BSc in Peace and Conflict Studies (Second Class Upper), bringing knowledge of conflict management, cross-cultural communication and inclusive, gender-sensitive working.
+<br><br>
+Experienced in supervising staff, managing accounts, supporting senior executives and liaising with clients, service providers and government officials.
+</p>
+<div class="competencies">
+<div class="competency"><span class="number">01</span><h3>Office Administration</h3><p>Office coordination, executive support, correspondence, scheduling and travel.</p></div>
+<div class="competency"><span class="number">02</span><h3>Operations &amp; Resources</h3><p>Contracts, invoicing, inventory, logistics and resource management.</p></div>
+<div class="competency"><span class="number">03</span><h3>Records Management</h3><p>Cataloguing, classification, digital documentation and confidentiality.</p></div>
+<div class="competency"><span class="number">04</span><h3>People &amp; Coordination</h3><p>Staff supervision, team meetings, recruitment and stakeholder relations.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="experience" id="experience">
+<div class="container">
+<div class="experience-heading">
+<p class="eyebrow">02 — CAREER HISTORY</p>
+<h2>Experience that<br><em>gets things moving.</em></h2>
+<p>Professional experience across operations, administration, research, publishing and information services.</p>
+</div>
+
+<div class="timeline">
+
+<article class="timeline-item">
+<div class="timeline-date">2023 — PRESENT</div>
+<div class="timeline-content">
+<p class="type">FREELANCE / SELF-EMPLOYED</p>
+<h3>Independent Academic Researcher</h3>
+<p class="company">Self-employed</p>
+<ul>
+<li>Provide independent research and academic support to undergraduate and postgraduate clients.</li>
+<li>Apply research, analysis, technical writing and editing skills while managing client communication, deadlines and confidentiality.</li>
+</ul>
+</div>
+</article>
+
+<article class="timeline-item">
+<div class="timeline-date">APRIL 2025 — NOVEMBER 2025</div>
+<div class="timeline-content">
+<p class="type">OPERATIONS</p>
+<h3>Operations Assistant</h3>
+<p class="company">Dribix Solutions</p>
+<ul>
+<li>Administered end-to-end rental operations, including invoicing, contract execution and payment tracking.</li>
+<li>Managed inventory, logistics and equipment maintenance schedules.</li>
+<li>Supported budgeting, forecasting and cash-flow management.</li>
+<li>Maintained worker-utilisation records to support accurate payroll processing.</li>
+<li>Supported recruitment, onboarding and offboarding of staff.</li>
+<li>Led weekly team meetings and served as a point of contact for clients.</li>
+</ul>
+</div>
+</article>
+
+<article class="timeline-item">
+<div class="timeline-date">APRIL 2024 — OCTOBER 2024</div>
+<div class="timeline-content">
+<p class="type">EXECUTIVE SUPPORT</p>
+<h3>Executive Assistant / Secretary</h3>
+<p class="company">Nelson Ezerioha &amp; Co (NWEZE Chambers), Owerri</p>
+<ul>
+<li>Provided secretarial and administrative support to senior executives.</li>
+<li>Managed calendars, appointments and correspondence.</li>
+<li>Coordinated travel arrangements and itineraries.</li>
+<li>Served as a first point of contact for clients and colleagues.</li>
+<li>Maintained confidentiality when handling sensitive client records.</li>
+</ul>
+</div>
+</article>
+
+<article class="timeline-item">
+<div class="timeline-date">MARCH 2022 — MAY 2023</div>
+<div class="timeline-content">
+<p class="type">REMOTE / CONTENT</p>
+<h3>Site Publisher</h3>
+<p class="company">MarieMax Solutions</p>
+<ul>
+<li>Researched, wrote and edited articles for publication.</li>
+<li>Applied technical writing and editing skills while maintaining consistent branding.</li>
+<li>Analysed engagement metrics to evaluate performance and inform content planning.</li>
+</ul>
+</div>
+</article>
+
+<article class="timeline-item">
+<div class="timeline-date">SEPTEMBER 2021 — DECEMBER 2022</div>
+<div class="timeline-content">
+<p class="type">INFORMATION SERVICES</p>
+<h3>Academic Librarian</h3>
+<p class="company">Federal University Oye-Ekiti, Ekiti State</p>
+<ul>
+<li>Managed library records, cataloguing, classification and documentation.</li>
+<li>Provided research and information support to students and academic staff.</li>
+<li>Supported daily library administration while maintaining accurate and confidential records.</li>
+</ul>
+</div>
+</article>
+
+<article class="timeline-item">
+<div class="timeline-date">MARCH 2017 — DECEMBER 2018</div>
+<div class="timeline-content">
+<p class="type">SUPERVISION / ACCOUNTS</p>
+<h3>Supervisor / Account Manager</h3>
+<p class="company">Hezetoria Petroleum Station, Akure</p>
+<ul>
+<li>Supervised station staff and day-to-day operations.</li>
+<li>Managed station accounts, sales records, cash handling and reconciliation.</li>
+<li>Prepared reports for management and supported stock and supply monitoring.</li>
+</ul>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<section class="education container" id="education">
+<div class="two-column">
+<div>
+<p class="eyebrow">03 — EDUCATION</p>
+<h2>Learning with<br><em>purpose.</em></h2>
+</div>
+<div>
+<div class="education-card">
+<p class="eyebrow">OCTOBER 2023</p>
+<h3>BSc. Peace and Conflict Studies</h3>
+<p>Second Class Upper</p>
+<p>Federal University Oye-Ekiti, Ekiti State, Nigeria</p>
+</div>
+
+<h3 class="cert-title">Professional Development &amp; Certifications</h3>
+
+<div class="cert-item"><span class="cert-year">2022</span><p><strong>Young African Leaders Initiative (YALI)</strong><br>Developing, Mentoring and Supporting Youth Leadership.</p></div>
+<div class="cert-item"><span class="cert-year">2022</span><p><strong>GAMIP</strong><br>Participant, VII GAMIP International Summit.</p></div>
+<div class="cert-item"><span class="cert-year">2022</span><p><strong>The ONE Campaign</strong><br>Poverty Alleviation &amp; Global Development Advocacy Programme.</p></div>
+<div class="cert-item"><span class="cert-year">2021</span><p><strong>Jobberman</strong><br>Soft Skills Training Certificate.</p></div>
+<div class="cert-item"><span class="cert-year">2016</span><p><strong>National Directorate of Employment</strong><br>Certificate in Computer Operations.</p></div>
+</div>
+</div>
+</section>
+
+<section class="community" id="community">
+<div class="container community-grid">
+<div>
+<p class="eyebrow light">04 — COMMUNITY ENGAGEMENT</p>
+<h2>Service beyond<br><em>the workplace.</em></h2>
+</div>
+<div>
+<article class="community-item">
+<p class="community-date">MARCH 2024 — PRESENT</p>
+<h3>Volunteer — Rise Against Hepatitis Global Initiative (RAHGI)</h3>
+<p>Supported planning, coordination and logistics of community health outreach, screening and testing activities. Worked with volunteers and Imo State Ministry of Health officials on public health awareness and community mobilisation.</p>
+</article>
+<article class="community-item">
+<p 
